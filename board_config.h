@@ -2,6 +2,7 @@
 #define BOARD_CONFIG_H
 
 #include <stm32f1xx_hal.h>
+#include "DeviceType_def.h"
 
 /* 功能开关：1=启用，0=禁用 */
 #define BOARD_SPI_ENABLE                 0
@@ -9,7 +10,7 @@
 
 /* 程序信息：固定写入Flash的0x08004000起始位置 */
 #define BOARD_VERSION                     0x0005
-#define BOARD_DEVICE_TYPE                 74
+#define BOARD_DEVICE_TYPE                 TYPE_WIRELESS_CHARGER
 
 /* 注册信息：STM32F103C8末段独占1KB页 */
 #define BOARD_UID_ADDRESS                 0x1FFFF7E8
