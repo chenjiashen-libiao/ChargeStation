@@ -1,0 +1,3 @@
+[submodule "HardwareCommon"]
+	path = HardwareCommon
+	url = https://github.com/LibiaoRobotics/HardwareCommon.git

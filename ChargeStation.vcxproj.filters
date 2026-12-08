@@ -318,7 +318,7 @@
     <ClInclude Include="board_config.h">
       <Filter>Header files</Filter>
     </ClInclude>
-    <ClInclude Include="..\HardwareBmspH7\BMSP_H7_V5\HardwareCommon\COM\DeviceType_def.h">
+    <ClInclude Include="HardwareCommon\COM\DeviceType_def.h">
       <Filter>Header files</Filter>
     </ClInclude>
     <ClInclude Include="UserSource\Drivers\adc.h">
